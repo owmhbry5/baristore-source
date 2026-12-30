@@ -4,6 +4,7 @@
 
 - **液态玻璃助手（LiquidGlassHelper）** — `zhosix/LiquidGlassHelper` (`com.zhosix.glass`)
 - **GestaltX** — `huami1314/GestaltX` (`com.huami.gestultx`)
+- **SwiftPili** — `haikiseven/SwiftPili` (`com.swiftpili.app`)
 
 ## 使用方法
 

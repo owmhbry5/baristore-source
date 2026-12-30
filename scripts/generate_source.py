@@ -16,7 +16,7 @@ from typing import Any
 # 软件源基础信息
 SOURCE_META: dict[str, Any] = {
     "name": "Personal iOS Sideload Source",
-    "subtitle": "自动同步官方 GitHub Releases（LiquidGlassHelper / GestaltX）",
+    "subtitle": "自动同步官方 GitHub Releases（LiquidGlassHelper / GestaltX / SwiftPili）",
     "description": "通过 GitHub Actions 定时同步原作者官方 Release，下载链接直指 GitHub 官方发布页。",
     "identifier": "com.personal.baristore.source",
     "sourceURL": "",
@@ -58,6 +58,24 @@ APPS_CONFIG: list[dict[str, Any]] = [
         "category": "utilities",
         "ipaPattern": r"^GestaltX(?!Helper).*\.ipa$",
         "minOSVersion": "26.0",
+    },
+    {
+        "repo": "haikiseven/SwiftPili",
+        "name": "SwiftPili",
+        "bundleIdentifier": "com.swiftpili.app",
+        "developerName": "haikiseven",
+        "subtitle": "原生 iOS / iPadOS 哔哩哔哩第三方客户端",
+        "localizedDescription": (
+            "100% 原生 Swift 6（UIKit / SwiftUI）打造的 iOS 与 iPadOS 哔哩哔哩第三方客户端。"
+            "支持 DASH / AV1 硬解、4K AirPlay 与 DLNA 投屏、高能进度条与 AI 视频总结、"
+            "互动弹幕与空降助手、自由选区 GIF 制作与离线列表连播。官方 Release 直链自动同步。"
+        ),
+        "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
+        "tintColor": "#FB7299",
+        "category": "entertainment",
+        "ipaPattern": r"^SwiftPili.*\.ipa$",
+        "minOSVersion": "18.0",
+        "skipPrerelease": True,
     },
 ]
 
@@ -105,6 +123,8 @@ def build_app_entry(cfg: dict[str, Any], max_versions: int = 5) -> dict[str, Any
     versions: list[dict[str, Any]] = []
     for rel in releases:
         if rel.get("draft"):
+            continue
+        if cfg.get("skipPrerelease") and rel.get("prerelease"):
             continue
         assets = rel.get("assets") or []
         ipa_asset = next(
