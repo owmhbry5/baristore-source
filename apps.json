@@ -137,12 +137,20 @@
       "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
       "tintColor": "#FB7299",
       "category": "entertainment",
-      "version": "1.1.1-rc1",
-      "versionDate": "2026-12-29T05:12:03Z",
-      "versionDescription": "### 功能更新\r\n\r\n1. 完善播放章节跳转体验：播放控制条时间行与竖屏全屏顶栏新增章节入口，支持横屏侧边抽屉与竖屏半屏章节列表、上一章 / 下一章跳转及 iPad 外接键盘快捷键（`Option + [` / `]`），常规视频、离线视频与番剧详情页同步补齐横向章节条，新下载视频支持离线章节（#14）。\r\n2. 首页推荐流新增顶部渐隐过渡效果（#13）。\r\n\r\n### 优化与修复\r\n\r\n1. 根据 B 站新 PCDN 下发策略改进，实验性支持改写 MCDN 节点，优化现有的 CDN 策略，并修复多连接并发容易卡在 `2/2` 的问题（拆分 `403` 与 `412 / 429` 限流判定，未验证镜像拒收与连接重置不再拉低全局并发，播放会话独立起步并在统计面板受限时给出提示）。\r\n2. 评论列表优先改用 WBI 接口加载并独立维护翻页游标，修复部分视频评论区首页为空的问题；按内容与帖子隔离 AI 评论过滤评分，减少误伤（#11）。\r\n3. 修复应用内点击官网、发布页等外部链接无响应的问题（#11）。\r\n4. 修复宽屏评论面板圆角裁切与底部留空问题（#13）。\r\n5. 修复分享面板工具按钮对比度异常，并优化从「我的」页面进入历史、收藏与设置时的转场流畅度。\r\n\r\n---\r\n\r\n### Build Info\r\n- **Version**: 1.1.1 (51)\r\n- **Commit**: `c323c78` (`c323c782aeac114c06cc8b2314001ae48099a1d3`)\r\n- **Built at**: 2026-12-29T05:11:44Z\r\n- **Toolchain**: Xcode 27.3 Build version 27C47\r\n- **Size**: 61099422 bytes\r\n- **SHA-256** (SwiftPili-v1.1.1-rc1.ipa): `d6f063bfef64b2b0a7d4b98806457ac433689cae3cadbe55508a0aab2a81d1d5`\r\n\r\n> Unsigned Release IPA for sideloading.\r\n\r\n**Full Changelog**: https://github.com/haikiseven/SwiftPili/compare/v1.1.0...v1.1.1-rc1",
-      "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.1-rc1/SwiftPili-v1.1.1-rc1.ipa",
-      "size": 61099422,
+      "version": "1.1.1-rc2",
+      "versionDate": "2027-01-01T08:30:51Z",
+      "versionDescription": "这次更新是 2027 年的第一个新版本，祝大家新年快乐。\r\n\r\n### 功能更新\r\n\r\n1. 新增「打开视频自动播放」设置（始终、仅 Wi-Fi、关闭），可在「设置 > 播放与控制」中按需调整（#15）。\r\n2. 支持自定义底部导航栏，可在「设置 > 外观与交互」中自由增删与排序（显示 3–5 个标签页，首页与我的必选）；从「我的」进入已添加到自定义底栏的页面时会自动切换到对应标签，并保持各页面滚动时底栏自动收起。\r\n3. 新增「长按倍速」档位设置与长按时的实时倍速提示，并在外观配色页支持一键恢复默认应用图标。\r\n4. 消息中心通知列表全新改版：重新整理「回复我的」「@我的」「收到的赞」「系统通知」的排版层级与图文卡片，兼顾浅色与深色模式可读性。\r\n5. 首页各频道、动态、直播与搜索列表统一补齐顶部渐隐过渡效果，并在浅色模式关闭氛围灯时还原视频、番剧详情页的浅色背景。\r\n\r\n### 优化与修复\r\n\r\n1. 重点优化高倍速（2x 及以上）播放流畅度，大幅减少高倍速下的画面掉帧。\r\n2. 全面优化评论区加载与展示：修复部分视频评论数量异常偏少或置顶评论丢失的问题，修复评论区偶尔卡在加载状态且点击刷新无效的问题，同时优化 AI 评论过滤性能与删除评论失败时的状态回滚。\r\n3. 优化章节列表、选集、AI 总结、音乐信息等弹窗的视觉风格与排布，修复音乐弹窗底部错位，并支持播放统计浮层滚动查看。\r\n4. 进一步优化 CDN 测速评分、缓存命中识别与多连接下载策略。\r\n5. 优化冷启动、列表滑动与界面刷新开销，降低长列表滚动时的卡顿与内存占用。\r\n\r\n---\r\n\r\n### Build Info\r\n- **Version**: 1.1.1 (52)\r\n- **Commit**: `a4e6293` (`a4e62930a7ebc8ab0b59828d716c17be08941593`)\r\n- **Built at**: 2027-01-01T08:30:35Z\r\n- **Toolchain**: Xcode 27.3 Build version 27C47\r\n- **Size**: 61328513 bytes\r\n- **SHA-256** (SwiftPili-v1.1.1-rc2.ipa): `9984366447b0184d7f3b0d5b76ba741b770876d826c4aad3f03ca9d27c9117cc`\r\n\r\n> Unsigned Release IPA for sideloading.\r\n\r\n**Full Changelog**: https://github.com/haikiseven/SwiftPili/compare/v1.1.1-rc1...v1.1.1-rc2",
+      "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.1-rc2/SwiftPili-v1.1.1-rc2.ipa",
+      "size": 61328513,
       "versions": [
+        {
+          "version": "1.1.1-rc2",
+          "date": "2027-01-01T08:30:51Z",
+          "localizedDescription": "这次更新是 2027 年的第一个新版本，祝大家新年快乐。\r\n\r\n### 功能更新\r\n\r\n1. 新增「打开视频自动播放」设置（始终、仅 Wi-Fi、关闭），可在「设置 > 播放与控制」中按需调整（#15）。\r\n2. 支持自定义底部导航栏，可在「设置 > 外观与交互」中自由增删与排序（显示 3–5 个标签页，首页与我的必选）；从「我的」进入已添加到自定义底栏的页面时会自动切换到对应标签，并保持各页面滚动时底栏自动收起。\r\n3. 新增「长按倍速」档位设置与长按时的实时倍速提示，并在外观配色页支持一键恢复默认应用图标。\r\n4. 消息中心通知列表全新改版：重新整理「回复我的」「@我的」「收到的赞」「系统通知」的排版层级与图文卡片，兼顾浅色与深色模式可读性。\r\n5. 首页各频道、动态、直播与搜索列表统一补齐顶部渐隐过渡效果，并在浅色模式关闭氛围灯时还原视频、番剧详情页的浅色背景。\r\n\r\n### 优化与修复\r\n\r\n1. 重点优化高倍速（2x 及以上）播放流畅度，大幅减少高倍速下的画面掉帧。\r\n2. 全面优化评论区加载与展示：修复部分视频评论数量异常偏少或置顶评论丢失的问题，修复评论区偶尔卡在加载状态且点击刷新无效的问题，同时优化 AI 评论过滤性能与删除评论失败时的状态回滚。\r\n3. 优化章节列表、选集、AI 总结、音乐信息等弹窗的视觉风格与排布，修复音乐弹窗底部错位，并支持播放统计浮层滚动查看。\r\n4. 进一步优化 CDN 测速评分、缓存命中识别与多连接下载策略。\r\n5. 优化冷启动、列表滑动与界面刷新开销，降低长列表滚动时的卡顿与内存占用。\r\n\r\n---\r\n\r\n### Build Info\r\n- **Version**: 1.1.1 (52)\r\n- **Commit**: `a4e6293` (`a4e62930a7ebc8ab0b59828d716c17be08941593`)\r\n- **Built at**: 2027-01-01T08:30:35Z\r\n- **Toolchain**: Xcode 27.3 Build version 27C47\r\n- **Size**: 61328513 bytes\r\n- **SHA-256** (SwiftPili-v1.1.1-rc2.ipa): `9984366447b0184d7f3b0d5b76ba741b770876d826c4aad3f03ca9d27c9117cc`\r\n\r\n> Unsigned Release IPA for sideloading.\r\n\r\n**Full Changelog**: https://github.com/haikiseven/SwiftPili/compare/v1.1.1-rc1...v1.1.1-rc2",
+          "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.1-rc2/SwiftPili-v1.1.1-rc2.ipa",
+          "size": 61328513,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.1.1-rc1",
           "date": "2026-12-29T05:12:03Z",
@@ -173,14 +181,6 @@
           "localizedDescription": "本次为 v1.1.0 第三个 RC 版本，仍处于测试阶段，可能存在界面异常、闪退或播放兼容性问题，如遇到问题请在 Issue 区反馈。\n\n### 功能更新\n\n1. 视频详情页操作栏与 Duo 侧边操作栏新增点踩按钮，并与点赞、三连互斥 (`970311a`)\n2. 动态页顶部栏与「更多关注」弹窗新增 UP 主排序，支持有更新优先、最近活跃、仅未读优先、按名称 (`970311a`)\n3. 评论 AI 过滤支持按账号聚合信号，并在个人空间显示封禁与争议标签 (`8a6e350`)\n\n### 优化与修复\n\n1. 改用 Xcode 27 / iOS 27 SDK 构建，恢复 iPhone Duo 原生适配 (`e60a239`)\n2. 大幅优化全屏与常规播放的耗电与发热，降低视频、弹幕、氛围光开销，并修复控制条隐藏后仍在后台刷新的问题 (`638bf19`)\n3. 修复视频与番剧二级评论区点头像或链接时先关闭评论抽屉的问题，返回后保留原楼中楼位置 (`31b2f50`)\n4. 优化侧边栏切换布局时的页面状态保留，以及「我的」、追番、关注、收藏和专栏阅读排版 (`cc1ac47`)\n\n---\n\n> Unsigned Release IPA for sideloading (TrollStore, AltStore, SideStore, Sideloadly, etc.).\n\n### Build Info\n- **Version**: `1.1.0`\n- **Build**: `48`\n- **Commit**: `e60a239` (`e60a2393b0d30b1225b37faf547fdb34712f4271`)\n- **Built at**: `2026-12-21T16:37:27Z`\n- **Toolchain**: `Xcode 27.1 Build version 27A9275`\n- **SHA-256** (`SwiftPili-v1.1.0-rc3.ipa`): `b62d8f6a270b0ff6600c08d65e5bc8a03977c420cd4ca926a6c6b6e39485e4f1`\n\n**Full Changelog**: https://github.com/haikiseven/SwiftPili/compare/v1.1.0-rc2...v1.1.0-rc3",
           "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc3/SwiftPili-v1.1.0-rc3.ipa",
           "size": 70859111,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "1.1.0-rc2",
-          "date": "2026-12-20T20:47:31Z",
-          "localizedDescription": "本次为 v1.1.0 第二个 RC 版本，仍处于测试阶段，可能存在界面异常、闪退或播放兼容性问题，如遇到问题请在 Issue 区反馈。\n\n### 功能更新\n\n1. iPhone Duo 外屏新增「全宽铺满 / 侧边操作栏」两档布局，支持状态栏随画面自动变色 (`e9ed2bf`)\n2. 新增三档直播沉浸模式、全屏侧滑返回，以及双击首页/动态/直播标签刷新 (`e9ed2bf`)\n3. 统一番剧详情页操作栏样式，并同步支持 Duo 侧边操作栏 (`e9ed2bf`)\n4. 播放器新增镜像、A-B 循环、按 UP/番剧记忆倍速与画质、弹幕列表及直播回放 (`c8e7436`)\n5. 新增官方评论翻译、关注 UP 新投稿自动缓存、课堂播放、专注模式过滤与观看时长统计 (`c376677` / `929f080`)\n\n### 优化与修复\n\n1. 完善客户端请求头、设备指纹与风控验证恢复流程 (`3b7be40`)\n2. 修复直播页分类标签消失、外屏控件亮度断层、详情页与评论框按钮错位及外屏圆角切割 (`e9ed2bf`)\n3. 修复设置页顶部模糊叠加、设置项偶发不显示与 iPad 返回主页短暂黑屏 (`0a44de4` / `e9ed2bf`)\n4. 优化路由与全屏转场衔接，进一步降低播放功耗 (`cafb233` / `c8e7436`)\n\n---\n\n> Unsigned Release IPA for sideloading (TrollStore, AltStore, SideStore, Sideloadly, etc.).\n\n### Build Info\n- **Version**: `1.1.0`\n- **Build**: `47`\n- **Commit**: `1c017e5` (`1c017e568b3ee42790a178bce0f076f92d175dfa`)\n- **Built at**: `2026-12-20T20:47:16Z`\n- **Toolchain**: `Xcode 26.6 Build version 17F113`\n- **SHA-256** (`SwiftPili-v1.1.0-rc2.ipa`): `90518658983d55831bc52e60f5d985300b2d09fd1f8484e5f9f17f07b5c7a88d`\n\n**Full Changelog**: https://github.com/haikiseven/SwiftPili/compare/v1.1.0-rc1...v1.1.0-rc2",
-          "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc2/SwiftPili-v1.1.0-rc2.ipa",
-          "size": 62198463,
           "minOSVersion": "18.0"
         }
       ],
